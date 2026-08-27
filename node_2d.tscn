@@ -1,7 +1,65 @@
 [gd_scene format=3 uid="uid://d28eesphhpxcq"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_mh3e1"]
+font_size = 36
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
 [node name="Node2D" type="Node2D" unique_id=77431855]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=305295172]
-offset_right = 1152.0
-offset_bottom = 652.0
+[node name="Control" type="Control" parent="." unique_id=1265747641]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1153.0
+offset_bottom = 653.0
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=305295172]
+modulate = Color(0.70980394, 0.7411765, 0.8784314, 0.27450982)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=396632038]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer" unique_id=681631594]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/MarginContainer/VBoxContainer" unique_id=1922464322]
+layout_mode = 2
+text = "Gatito"
+label_settings = SubResource("LabelSettings_mh3e1")
+horizontal_alignment = 1
+
+[node name="Control" type="Control" parent="Control/MarginContainer/VBoxContainer" unique_id=248658010]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.35
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=231641723]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="Control/MarginContainer/VBoxContainer/VBoxContainer" unique_id=92607968]
+layout_mode = 2
+offset_transform_enabled = true
+text = "Jugar"
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1553806261]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="Button2" type="Button" parent="Control/MarginContainer/VBoxContainer/VBoxContainer" unique_id=67605744]
+layout_mode = 2
+text = "Salir
+"
